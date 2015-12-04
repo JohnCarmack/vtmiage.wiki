@@ -83,7 +83,7 @@ Les séances sont générées automatiquement avec l’outil.
 Pour modifier une séance il faut double cliquer sur la séance voulu qui se trouve dans le planning.
 Modifier l’élément souhaité avec l’interface.
 
-       5.2 –Supprimer une séance
+     5.2 –Supprimer une séance
 
 Pour supprimer une séance il faut double cliquer sur la séance voulu qui se trouve dans le planning. Puis sélectionner le bouton supprimer.
 
