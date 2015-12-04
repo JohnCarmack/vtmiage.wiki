@@ -1,29 +1,91 @@
-L’application VTMiage a pour but de mettre en place et visualiser des plannings pour les différentes filières.
-Cette application se présente sous forme de formulaire.
-L'utilisateur a la possibilité de créer, consulter ou supprimer plusieurs éléments : Filière, Matière, Enseignement et Séance.
 
-Filière :
+Guide d’utilisation de l’application VT
 
-Pour la création, la consultation et la suppression d'une filière il est nécessaire d'indiquer le nom de cette dernière (ex : MIAGEM2A).
+L’application VTMiage a pour but de mettre en place et visualiser des plannings pour les différentes filières. Cette application se présente sous forme de formulaire. L'utilisateur a la possibilité de créer, consulter ou supprimer plusieurs éléments : Filière, Matière, Enseignement et Séance. Ce document a pour but de montrer son utilisation.
 
-Matière :
+1 – Accueil
 
-Lors de la création d'une matière il faut sélectionner une filière et indiquer le nom de la matière.
-Pour consulter ou supprimer une matière il faut seulement indiquer le nom la matière.
+Avec cette interface il est possible :
+-	de visualiser le planning au format mois, semaine ou jour. 
+-	de voir les cours dans les  mois suivants.
+-	De créer, modifier et supprimer des filières, des matières, des enseignements et enfin des séances.
+
+2 – les filières 
+
+	2.1 – Créer une filière
+
+Pour créer une filière, sélectionner le bouton filière de l’accueil et sélectionner « créer une filière » du menu déroulant.
+
+Pour finaliser la création l’utilisateur doit renseigner le nom de la filière et valider.
+ 
+	2.2 – Consulter une filière
+
+Pour consulter une filière, sélectionner le bouton filière de l’accueil et sélectionner « Consulter une Filière » du menu déroulant.
+ 
+Une liste déroulante contenant toutes les filières s’affichera. Une fois la filière sélectionnée, le planning de l’Accueil ce mettra à jour et affichera tous les cours la concernant.
+
+	2.3 – Supprimer une filière
+
+Pour supprimer une filière, sélectionner le bouton filière de l’accueil et sélectionner « Supprimer une Filière » du menu déroulant.
+ 
+
+Une liste déroulante contenant toutes les filières s’affichera. Une fois la filière sélectionnée, cette dernière sera supprimée.
+
+3 – les Matières 
+
+	3.1 – Créer une matière
+
+Pour créer une matière, sélectionner le bouton matière de l’accueil et sélectionner « créer une matière » du menu déroulant.
+ 
+Pour finaliser la création, l’utilisateur doit renseigner le nom de la matière et sélectionner la filière concerné par cette matière. Valider après avoir donné tous les renseignements.
+ 
+
+	3.2 – Consulter une matière
+
+Pour consulter une matière, sélectionner le bouton filière de l’accueil et sélectionner « Consulter une matière » du menu déroulant.
+ 
+Une liste déroulante contenant toutes les matières s’affichera. Une fois la matière sélectionnée, le planning de l’Accueil ce mettra à jour et affichera tous les cours de toutes les filières la concernant.
+
+	3.3 – Supprimer une matière
+
+Pour supprimer une matière, sélectionner le bouton matière de l’accueil et sélectionner « supprimer une matière » du menu déroulant.
+ 
+Une liste déroulante contenant toutes les matières s’affichera. Une fois la matière sélectionnée, cette dernière sera supprimée.
+
+4 – les Enseignements 
+
+	4.1 – Créer un enseignement
+Pour créer un enseignement, sélectionner le bouton enseignement de l’accueil et sélectionner « créer un enseignement » du menu déroulant.
+
+ 
+
+Pour finaliser la création, l’utilisateur doit renseigner les différents éléments proposés par le formulaire de création.
+
+ 
+	4.2 – Consulter un enseignement
+
+Pour consulter un enseignement, sélectionner le bouton enseignement de l’accueil et sélectionner « Consulter un enseignement » du menu déroulant.
+ 
+Une liste déroulante contenant toutes les enseignements s’affichera. Une fois l’enseignement sélectionné, le planning de l’Accueil ce mettra à jour et affichera tous les cours la concernant.
+
+	4.3 – Supprimer un enseignement
+
+Pour supprimer un enseignement, sélectionner le bouton enseignement de l’accueil et sélectionner « supprimer un enseignement » du menu déroulant.
+ 
+Une liste déroulante contenant toutes les enseignements s’affichera. Une fois l’enseignement sélectionné, ce dernier sera supprimé.
+
+5 – les Séances
+
+Les séances sont générées automatiquement avec l’outil.
+
+	5.1 – Modifier une séance
+
+Pour modifier une séance il faut double cliquer sur la séance voulu qui se trouve dans le planning.
+Modifier l’élément souhaité avec l’interface.
+
+5.2 –Supprimer une séance
+
+Pour supprimer une séance il faut double cliquer sur la séance voulu qui se trouve dans le planning. Puis sélectionner le bouton supprimer.
 
 
-Enseignement :
 
-Pour consulter ou supprimer un enseignement il faut seulement indiquer le nom de l'enseignement.
-Pour créer un enseignement il est nécessaire de renseigner de nombreuses informations:
-
- - le nom de la matière pour lequel cet enseignement correspond
- - le type d'enseignement
- - le nom de l'enseignement créé, la date de commencement de l'enseignement,
-le nombre total d'heures correspondant à cet enseignement, le nombre d'heure par séance voulu et enfin le nombre de séance par semaine. 
-
-Séance :
-
-Les séances peuvent être modifiées ou supprimer en cliquant sur la séance souhaitée sur le planning.
-
-Le planning permet de visualiser l’emploi du temps d’une promotion, d’une matière et d’un enseignement spécifique.
